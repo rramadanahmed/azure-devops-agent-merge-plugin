@@ -2,6 +2,10 @@
 
 This private VS Code Insiders extension adds an Azure Repos pull request pill and Autopilot panel to the Agents window. The panel displays pull request checks, blocking branch policies, review threads, repair actions, and opt-in automation.
 
+![Opening the Azure Repos pull request panel and expanding Autopilot toggles](docs/panel-opening.gif)
+
+![Expanded Azure Repos Autopilot panel showing checks, Address Reviews, and Autopilot toggles](docs/panel-preview.png)
+
 ## Prerequisites
 
 Install and verify these tools before you build or run the extension.

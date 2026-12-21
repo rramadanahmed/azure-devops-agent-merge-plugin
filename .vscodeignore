@@ -1,6 +1,7 @@
 src/**
 test/**
 types/**
+docs/**
 tsconfig.json
 package-lock.json
 *.vsix
