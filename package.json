@@ -1,0 +1,24 @@
+{
+  "name": "azure-repos-autopilot",
+  "displayName": "Azure Repos Autopilot",
+  "publisher": "local-dev",
+  "version": "0.1.0",
+  "description": "Azure Repos pull request artifacts and opt-in repair in the VS Code Agents window.",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": { "vscode": "^1.152.0" },
+  "categories": ["Other"],
+  "extensionKind": ["ui"],
+  "main": "./out/extension.js",
+  "activationEvents": ["onChatArtifactIntegration"],
+  "enabledApiProposals": ["chatArtifactIntegrations"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.9.0"
+  }
+}
